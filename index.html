@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Jahanvi ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #fff0f5, #ffffff);
+  text-align: center;
+  color: #444;
+  overflow-x: hidden;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 2.6em;
+}
+
+.glow span {
+  color: #e91e63;
+  text-shadow: 0 0 8px #ff9ecf, 0 0 20px #ffb6c1;
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from { text-shadow: 0 0 8px #ff9ecf; }
+  to { text-shadow: 0 0 25px #ff69b4; }
+}
+
+h2 {
+  color: #e91e63;
+  margin-top: 40px;
+}
+
+p {
+  max-width: 520px;
+  margin: 15px auto;
+  font-size: 1.1em;
+}
+
+.divider {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(to right, #e91e63, #ffb6c1);
+  margin: 25px auto;
+  border-radius: 5px;
+}
+
+/* Photos */
+.photos img {
+  width: 85%;
+  max-width: 330px;
+  margin: 20px auto;
+  border-radius: 24px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+  display: block;
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.96);
+  margin: 16px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 440px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(233,30,99,0.18);
+  font-size: 1.05em;
+}
+
+/* Countdown */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.time-box {
+  background: white;
+  padding: 14px 18px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(233,30,99,0.2);
+  min-width: 70px;
+}
+
+.time-box span {
+  display: block;
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #e91e63;
+}
+
+.time-box small {
+  font-size: 0.8em;
+}
+
+/* Proposal / Surprise */
+.proposal {
+  background: linear-gradient(to bottom, #fff, #fff0f5);
+  margin: 50px auto;
+  padding: 30px 20px;
+  max-width: 520px;
+  border-radius: 26px;
+  box-shadow: 0 20px 40px rgba(233,30,99,0.25);
+}
+
+.proposal button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 25px;
+  background: #e91e63;
+  color: white;
+  font-size: 1em;
+}
+
+/* Footer */
+footer {
+  margin: 40px 0;
+  color: #e91e63;
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+/* Falling hearts */
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  color: rgba(233,30,99,0.75);
+  animation: fall linear infinite;
+  z-index: 0;
+}
+
+@keyframes fall {
+  from { transform: translateY(-10px); opacity: 1; }
+  to { transform: translateY(110vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="glow">Happy Birthday <span>Jahanvi</span> ❤️</h1>
+<div class="divider"></div>
+
+<p>
+This little corner on the internet exists just for you 😘
+</p>
+
+<h2>Counting Down to Your Day ✨</h2>
+
+<div class="countdown">
+  <div class="time-box"><span id="days">0</span><small>Days</small></div>
+  <div class="time-box"><span id="hours">0</span><small>Hours</small></div>
+  <div class="time-box"><span id="minutes">0</span><small>Minutes</small></div>
+  <div class="time-box"><span id="seconds">0</span><small>Seconds</small></div>
+</div>
+
+<div class="photos">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+</div>
+
+<h2>Reasons Why I Love You</h2>
+
+<div class="card">1. Your kindness makes every space warmer.</div>
+<div class="card">2. You understand me even when I don’t say a word.</div>
+<div class="card">3. You turn ordinary moments into beautiful memories.</div>
+<div class="card">4. Your smile feels like home to me.</div>
+<div class="card">5. You make me want to be better every day.</div>
+
+<div class="card">6. You make even silence comforting.</div>
+<div class="card">7. Your laughter fixes bad days.</div>
+<div class="card">8. You care deeply and love honestly.</div>
+<div class="card">9. You make me feel understood.</div>
+<div class="card">10. You bring peace where there was chaos.</div>
+
+<div class="card">11. Your presence feels like safety.</div>
+<div class="card">12. You believe in me.</div>
+<div class="card">13. You make ordinary days special.</div>
+<div class="card">14. You love with your whole heart.</div>
+<div class="card">15. You are effortlessly beautiful.</div>
+
+<div class="card">16. You inspire me every day.</div>
+<div class="card">17. You are patient and gentle.</div>
+<div class="card">18. You feel like destiny.</div>
+<div class="card">19. You make love feel easy.</div>
+<div class="card">20. Because loving you feels right.</div>
+
+<div class="proposal">
+  <h2>A Little Surprise 💝</h2>
+  <button onclick="showLove()">Tap Here</button>
+  <p id="secret" style="display:none; margin-top:20px; font-size:1.2em;">
+    Loving you is the best thing I ever did. 
+    You deserve everything.
+    I am so proud of my girl 🥹
+    I LOVE YOU MORE🐈‍⬛❤️
+  </p>
+</div>
+
+<footer>
+Forever grateful for you 💖  
+<br>29 January 2026
+</footer>
+
+<script>
+/* Falling hearts */
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 4) + "s";
+  heart.style.fontSize = (16 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 7000);
+}
+setInterval(createHeart, 400);
+
+/* Countdown */
+const targetDate = new Date("January 29, 2026 00:00:00").getTime();
+setInterval(() => {
+  const now = new Date().getTime();
+  const diff = targetDate - now;
+  document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+  document.getElementById("hours").innerText = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  document.getElementById("minutes").innerText = Math.floor((diff / (1000 * 60)) % 60);
+  document.getElementById("seconds").innerText = Math.floor((diff / 1000) % 60);
+}, 1000);
+
+/* Surprise */
+function showLove() {
+  document.getElementById("secret").style.display = "block";
+}
+</script>
+
+</body>
+</html>
